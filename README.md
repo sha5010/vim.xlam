@@ -55,6 +55,8 @@ Designed with extensibility in mind, you can create your own methods and easily 
 3. Launch Excel, go to File &gt; Options &gt; Add-Ins, and click the **Go...** button at the bottom of the screen.
 4. Click the **Browse...** button, select the saved vim.xlam, and add the add-in.
 
+Note: In case of a "protected view" error, right-click `vim.xlam` and select "Unblock."
+
 | :exclamation: **Attention** |
 | ---- |
 | **This project is currently under development**. There may be frequent breaking changes during releases. Please check the release notes before updating. |
